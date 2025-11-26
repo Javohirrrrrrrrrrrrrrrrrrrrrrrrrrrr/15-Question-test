@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML, CSS, JavaScript Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>HTML, CSS, JavaScript Test</h1>
+        <p>Quyidagi 15 ta savolga javob bering. Har bir savol ma'lum ballga ega.</p>
+        
+        <form id="quiz-form">
+            <div class="question" data-points="5">
+                <h3>1. HTML qisqartmasi nima? (5 ball)</h3>
+                <label><input type="radio" name="q1" value="a"> A) HyperText Markup Language</label><br>
+                <label><input type="radio" name="q1" value="b"> B) HighTech Modern Language</label><br>
+                <label><input type="radio" name="q1" value="c"> C) HyperTransfer Markup Language</label>
+            </div>
+            
+            <div class="question" data-points="3">
+                <h3>2. CSS qayerda yozilishi mumkin? (3 ball)</h3>
+                <label><input type="checkbox" name="q2" value="a"> A) Alohida .css faylda</label><br>
+                <label><input type="checkbox" name="q2" value="b"> B) HTML faylning style tegi ichida</label><br>
+                <label><input type="checkbox" name="q2" value="c"> C) Elementning style atributida</label>
+            </div>
+            
+            <div class="question" data-points="4">
+                <h3>3. JavaScript qanday dasturlash tili? (4 ball)</h3>
+                <label><input type="radio" name="q3" value="a"> A) Kompilyatsiya qilinadigan</label><br>
+                <label><input type="radio" name="q3" value="b"> B) Interpretatsiya qilinadigan</label><br>
+                <label><input type="radio" name="q3" value="c"> C) Assembler tili</label>
+            </div>
+            
+            <div class="question" data-points="5">
+                <h3>4. Quyidagi HTML teglaridan qaysi biri to'g'ri yopilgan? (5 ball)</h3>
+                <label><input type="radio" name="q4" value="a"> A) &lt;br&gt;</label><br>
+                <label><input type="radio" name="q4" value="b"> B) &lt;img src="image.jpg"&gt;</label><br>
+                <label><input type="radio" name="q4" value="c"> C) &lt;input type="text"&gt;</label>
+            </div>
+            
+            <div class="question" data-points="6">
+                <h3>5. CSS-da class va id o'rtasidagi farq nima? (6 ball)</h3>
+                <label><input type="radio" name="q5" value="a"> A) Class bir nechta elementga, id faqat bitta elementga qo'llaniladi</label><br>
+                <label><input type="radio" name="q5" value="b"> B) Id bir nechta elementga, class faqat bitta elementga qo'llaniladi</label><br>
+                <label><input type="radio" name="q5" value="c"> C) Farqi yo'q</label>
+            </div>
+            
+            <div class="question" data-points="4">
+                <h3>6. JavaScript-da o'zgaruvchi e'lon qilish usullari qaysilar? (4 ball)</h3>
+                <label><input type="checkbox" name="q6" value="a"> A) var</label><br>
+                <label><input type="checkbox" name="q6" value="b"> B) let</label><br>
+                <label><input type="checkbox" name="q6" value="c"> C) const</label>
+            </div>
+            
+            <div class="question" data-points="5">
+                <h3>7. HTML5 bilan qaysi yangi semantik teglar kiritildi? (5 ball)</h3>
+                <label><input type="checkbox" name="q7" value="a"> A) &lt;header&gt;</label><br>
+                <label><input type="checkbox" name="q7" value="b"> B) &lt;footer&gt;</label><br>
+                <label><input type="checkbox" name="q7" value="c"> C) &lt;div&gt;</label>
+            </div>
+            
+            <div class="question" data-points="3">
+                <h3>8. CSS Flexbox modeli nima? (3 ball)</h3>
+                <label><input type="radio" name="q8" value="a"> A) Bir o'lchovli layout modeli</label><br>
+                <label><input type="radio" name="q8" value="b"> B) Ikki o'lchovli layout modeli</label><br>
+                <label><input type="radio" name="q8" value="c"> C) Jadval layout modeli</label>
+            </div>
+            
+            <div class="question" data-points="6">
+                <h3>9. JavaScript-da "==" va "===" operatorlari o'rtasidagi farq nima? (6 ball)</h3>
+                <label><input type="radio" name="q9" value="a"> A) "==" qiymatni, "===" qiymat va turini solishtiradi</label><br>
+                <label><input type="radio" name="q9" value="b"> B) "===" qiymatni, "==" qiymat va turini solishtiradi</label><br>
+                <label><input type="radio" name="q9" value="c"> C) Farqi yo'q</label>
+            </div>
+            
+            <div class="question" data-points="4">
+                <h3>10. Quyidagilardan qaysi biri CSS selektori emas? (4 ball)</h3>
+                <label><input type="radio" name="q10" value="a"> A) .class</label><br>
+                <label><input type="radio" name="q10" value="b"> B) #id</label><br>
+                <label><input type="radio" name="q10" value="c"> C) $name</label>
+            </div>
+            
+            <div class="question" data-points="5">
+                <h3>11. HTML form elementi qanday teglar bilan yaratiladi? (5 ball)</h3>
+                <label><input type="checkbox" name="q11" value="a"> A) &lt;form&gt;</label><br>
+                <label><input type="checkbox" name="q11" value="b"> B) &lt;input&gt;</label><br>
+                <label><input type="checkbox" name="q11" value="c"> C) &lt;forminput&gt;</label>
+            </div>
+            
+            <div class="question" data-points="4">
+                <h3>12. CSS Grid nima? (4 ball)</h3>
+                <label><input type="radio" name="q12" value="a"> A) Ikki o'lchovli layout tizimi</label><br>
+                <label><input type="radio" name="q12" value="b"> B) Bir o'lchovli layout tizimi</label><br>
+                <label><input type="radio" name="q12" value="c"> C) Jadval yaratish tizimi</label>
+            </div>
+            
+            <div class="question" data-points="6">
+                <h3>13. JavaScript-da "closure" nima? (6 ball)</h3>
+                <label><input type="radio" name="q13" value="a"> A) Funktsiya o'z yaratilgan muhitga kirish huquqini saqlab qolishi</label><br>
+                <label><input type="radio" name="q13" value="b"> B) Funktsiyani yopish</label><br>
+                <label><input type="radio" name="q13" value="c"> C) O'zgaruvchini yashirish</label>
+            </div>
+            
+            <div class="question" data-points="3">
+                <h3>14. HTML-da ro'yxat yaratish uchun qaysi teglar ishlatiladi? (3 ball)</h3>
+                <label><input type="checkbox" name="q14" value="a"> A) &lt;ul&gt;</label><br>
+                <label><input type="checkbox" name="q14" value="b"> B) &lt;ol&gt;</label><br>
+                <label><input type="checkbox" name="q14" value="c"> C) &lt;li&gt;</label>
+            </div>
+            
+            <div class="question" data-points="5">
+                <h3>15. Media so'rovi (media query) nima? (5 ball)</h3>
+                <label><input type="radio" name="q15" value="a"> A) Ekran o'lchamiga qarab turli CSS qoidalarini qo'llash</label><br>
+                <label><input type="radio" name="q15" value="b"> B) Media fayllarni yuklash</label><br>
+                <label><input type="radio" name="q15" value="c"> C) Serverga so'rov yuborish</label>
+            </div>
+            
+            <button type="button" id="calculate-btn">Balni hisoblash</button>
+        </form>
+        
+        <div id="result" class="result"></div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
